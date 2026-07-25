@@ -25,4 +25,7 @@ Um sistema completo de monitoramento de hardware desenvolvido em Python utilizan
 
 ## 📋 Como Executar
 
-1. **Clone o repositório:**
+1. **Clonar o repositório:**
+   ```bash
+   git clone [https://github.com/francisco1872klja-ui/Monitor-Desempenho-.git](https://github.com/francisco1872klja-ui/Monitor-Desempenho-.git)
+   cd Monitor-Desempenho-
